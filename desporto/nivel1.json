@@ -1,0 +1,140 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "id": 2101,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Que país venceu o Mundial de Futebol de 2018, disputado na Rússia?",
+      "correct_answer": "França",
+      "incorrect_answers": ["Croácia", "Bélgica", "Inglaterra"]
+    },
+    {
+      "id": 2102,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Em que ano Portugal venceu o Campeonato da Europa de futebol?",
+      "correct_answer": "2016",
+      "incorrect_answers": ["2004", "2012", "2021"]
+    },
+    {
+      "id": 2103,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Que clube português é conhecido como 'Os Dragões'?",
+      "correct_answer": "FC Porto",
+      "incorrect_answers": ["Benfica", "Sporting CP", "SC Braga"]
+    },
+    {
+      "id": 2104,
+      "type": "boolean",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "A temporada de 2016 da Fórmula 1 teve um total de 20 corridas.",
+      "correct_answer": "Falso",
+      "incorrect_answers": ["Verdadeiro"]
+    },
+    {
+      "id": 2105,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Com que clube Steven Gerrard venceu a Liga dos Campeões?",
+      "correct_answer": "Liverpool",
+      "incorrect_answers": ["Real Madrid", "Chelsea", "Manchester City"]
+    },
+    {
+      "id": 2106,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Que clube venceu a Premier League na época 2015-2016, depois de uma campanha de conto de fadas?",
+      "correct_answer": "Leicester City",
+      "incorrect_answers": ["Tottenham Hotspur", "Watford", "Stoke City"]
+    },
+    {
+      "id": 2107,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Que alcunha tem o Sport Lisboa e Benfica?",
+      "correct_answer": "As Águias",
+      "incorrect_answers": ["Os Leões", "Os Dragões", "Os Guerreiros"]
+    },
+    {
+      "id": 2108,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Como se chama o 'instrumento' usado para bater na bola branca no snooker ou no bilhar?",
+      "correct_answer": "Taco",
+      "incorrect_answers": ["Raquete", "Bastão", "Maço"]
+    },
+    {
+      "id": 2109,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Que país organizou os Jogos Olímpicos de Verão de 2020?",
+      "correct_answer": "Japão",
+      "incorrect_answers": ["China", "Austrália", "Alemanha"]
+    },
+    {
+      "id": 2110,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Como se chama o estádio do Sporting CP?",
+      "correct_answer": "Estádio José Alvalade",
+      "incorrect_answers": ["Estádio da Luz", "Estádio do Dragão", "Estádio do Bessa"]
+    },
+    {
+      "id": 2111,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Que país organizou o Euro 2004?",
+      "correct_answer": "Portugal",
+      "incorrect_answers": ["Espanha", "Grécia", "França"]
+    },
+    {
+      "id": 2112,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Qual era a alcunha de Eusébio?",
+      "correct_answer": "Pantera Negra",
+      "incorrect_answers": ["O Rei", "O Fenómeno", "O Bruxo"]
+    },
+    {
+      "id": 2113,
+      "type": "boolean",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Shaquille O'Neal só marcou um triplo em toda a carreira.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 2114,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Quem venceu o Campeonato do Mundo de Pilotos de Fórmula 1 de 2016?",
+      "correct_answer": "Nico Rosberg",
+      "incorrect_answers": ["Lewis Hamilton", "Max Verstappen", "Kimi Räikkönen"]
+    },
+    {
+      "id": 2115,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Desporto",
+      "question": "Em que modalidade se destacou a portuguesa Rosa Mota?",
+      "correct_answer": "Atletismo (maratona)",
+      "incorrect_answers": ["Natação", "Ciclismo", "Ténis"]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "id": 2301,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Quantas vezes Martina Navratilova venceu o torneio de singulares de Wimbledon?",
+      "correct_answer": "Nove",
+      "incorrect_answers": ["Dez", "Sete", "Oito"]
+    },
+    {
+      "id": 2302,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Quem marcou o golo da vitória nos descontos da final da Liga dos Campeões de 1999, entre o Manchester United e o Bayern de Munique?",
+      "correct_answer": "Ole Gunnar Solskjær",
+      "incorrect_answers": ["Dwight Yorke", "Andy Cole", "David Beckham"]
+    },
+    {
+      "id": 2303,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Com que parceiro de pares John McEnroe teve mais sucesso?",
+      "correct_answer": "Peter Fleming",
+      "incorrect_answers": ["Mark Woodforde", "Michael Stich", "Mary Carillo"]
+    },
+    {
+      "id": 2304,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Qual destas cidades europeias foi a primeira a organizar três vezes os Jogos Olímpicos de Verão modernos?",
+      "correct_answer": "Londres",
+      "incorrect_answers": ["Paris", "Atenas", "Roma"]
+    },
+    {
+      "id": 2305,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Qual destas cidades russas NÃO teve um estádio usado no Mundial de 2018?",
+      "correct_answer": "Vladivostok",
+      "incorrect_answers": ["Rostov-on-Don", "Ecaterimburgo", "Kaliningrado"]
+    },
+    {
+      "id": 2306,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Que futebolista italiano indicou a Neuer para onde ia rematar e acabou por atirar ao lado, no Itália-Alemanha do EURO 2016?",
+      "correct_answer": "Pellè",
+      "incorrect_answers": ["Insigne", "Barzagli", "Giaccherini"]
+    },
+    {
+      "id": 2307,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Quantas Taças dos Clubes Campeões Europeus venceu o Benfica?",
+      "correct_answer": "2",
+      "incorrect_answers": ["1", "3", "4"]
+    },
+    {
+      "id": 2308,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Quem foi o melhor marcador do Mundial de 1966?",
+      "correct_answer": "Eusébio",
+      "incorrect_answers": ["Geoff Hurst", "Pelé", "Bobby Charlton"]
+    },
+    {
+      "id": 2309,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Em que Jogos Olímpicos Rosa Mota conquistou a medalha de ouro na maratona?",
+      "correct_answer": "Seul 1988",
+      "incorrect_answers": ["Los Angeles 1984", "Barcelona 1992", "Moscovo 1980"]
+    },
+    {
+      "id": 2310,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Quem é o jogador com mais jogos realizados pelo Manchester United?",
+      "correct_answer": "Ryan Giggs",
+      "incorrect_answers": ["David Beckham", "Wayne Rooney", "Eric Cantona"]
+    },
+    {
+      "id": 2311,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Que seleção foi derrotada pela Inglaterra nas meias-finais do Mundial de 1966?",
+      "correct_answer": "Portugal",
+      "incorrect_answers": ["Alemanha Ocidental", "União Soviética", "Brasil"]
+    },
+    {
+      "id": 2312,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Onde se realizaram os Jogos da XXII Olimpíada?",
+      "correct_answer": "Moscovo",
+      "incorrect_answers": ["Barcelona", "Tóquio", "Los Angeles"]
+    },
+    {
+      "id": 2313,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Que piloto português subiu ao pódio no Grande Prémio dos EUA de Fórmula 1 de 2005?",
+      "correct_answer": "Tiago Monteiro",
+      "incorrect_answers": ["Pedro Lamy", "António Félix da Costa", "Pedro Chaves"]
+    },
+    {
+      "id": 2314,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Em que corrida ficou decidido o Campeonato de Pilotos de Fórmula 1 de 2018?",
+      "correct_answer": "México",
+      "incorrect_answers": ["Estados Unidos", "Bélgica", "Abu Dhabi"]
+    },
+    {
+      "id": 2315,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Desporto",
+      "question": "Em que ano o Mazda 787B venceu as 24 Horas de Le Mans?",
+      "correct_answer": "1991",
+      "incorrect_answers": ["1990", "2000", "1987"]
+    }
+  ]
+}

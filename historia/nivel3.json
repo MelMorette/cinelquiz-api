@@ -1,0 +1,140 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "id": 1301,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "Que países participaram na 'Guerra da Lagosta'?",
+      "correct_answer": "França e Brasil",
+      "incorrect_answers": ["Canadá e Noruega", "Austrália e Nova Zelândia", "Estados Unidos e Inglaterra"]
+    },
+    {
+      "id": 1302,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "Qual foi a última colónia cedida pelo Reino Unido, marcando o fim do Império Britânico?",
+      "correct_answer": "Hong Kong",
+      "incorrect_answers": ["Índia", "Austrália", "Irlanda"]
+    },
+    {
+      "id": 1303,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "O pianista Frédéric Chopin foi compositor de que período musical?",
+      "correct_answer": "Romântico",
+      "incorrect_answers": ["Clássico", "Barroco", "Renascentista"]
+    },
+    {
+      "id": 1304,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "Qual destes físicos teóricos foi o primeiro a prever a existência de antimatéria?",
+      "correct_answer": "Paul Dirac",
+      "incorrect_answers": ["Niels Bohr", "Albert Einstein", "Werner Heisenberg"]
+    },
+    {
+      "id": 1305,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "Que imperador bizantino mandou construir a Hagia Sophia?",
+      "correct_answer": "Justiniano I",
+      "incorrect_answers": ["Constantino IV", "Arcádio", "Teodósio, o Grande"]
+    },
+    {
+      "id": 1306,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "No Triunvirato Romano de 42 a.C., que região da República Romana foi atribuída a Lépido?",
+      "correct_answer": "Hispânia",
+      "incorrect_answers": ["Itália", "Gália", "Ásia"]
+    },
+    {
+      "id": 1307,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "Que presidente dos EUA, segundo a lenda, foi demasiado honesto para mentir ao pai sobre ter cortado uma cerejeira?",
+      "correct_answer": "George Washington",
+      "incorrect_answers": ["Abraham Lincoln", "Thomas Jefferson", "James Monroe"]
+    },
+    {
+      "id": 1308,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "Em que cidade abriu o primeiro parque Legoland, em 1968?",
+      "correct_answer": "Billund, Dinamarca",
+      "incorrect_answers": ["Carlsbad, Califórnia", "Winter Haven, Flórida", "Nagoya, Japão"]
+    },
+    {
+      "id": 1309,
+      "type": "boolean",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "O verdadeiro nome de Josef Estaline era Ioseb Bessarionis dze Dzugashvili.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 1310,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "Que rei de Inglaterra enfrentou a Revolta dos Camponeses em 1381?",
+      "correct_answer": "Ricardo II",
+      "incorrect_answers": ["Eduardo III", "Eduardo II", "Henrique IV"]
+    },
+    {
+      "id": 1311,
+      "type": "boolean",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "O garfo chegou a Itália antes de qualquer outro país europeu.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 1312,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "Em que ano ocorreu o ataque com gás sarin no metro de Tóquio?",
+      "correct_answer": "1995",
+      "incorrect_answers": ["2001", "2011", "1991"]
+    },
+    {
+      "id": 1313,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "Quando foi Adolf Hitler nomeado chanceler da Alemanha?",
+      "correct_answer": "30 de janeiro de 1933",
+      "incorrect_answers": ["1 de setembro de 1939", "27 de fevereiro de 1933", "6 de outubro de 1939"]
+    },
+    {
+      "id": 1314,
+      "type": "boolean",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "Os emus venceram a 'Grande Guerra dos Emus' de 1932.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 1315,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "História",
+      "question": "Em que dia a ARPANET sofreu uma falha de rede de 4 horas?",
+      "correct_answer": "27 de outubro de 1980",
+      "incorrect_answers": ["21 de novembro de 1969", "29 de outubro de 1969", "9 de dezembro de 1991"]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "id": 2201,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Que piloto de Fórmula 1 mudou de equipa a meio da temporada de 2017?",
+      "correct_answer": "Carlos Sainz Jr.",
+      "incorrect_answers": ["Daniil Kvyat", "Jolyon Palmer", "Rio Haryanto"]
+    },
+    {
+      "id": 2202,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Quem marcou o golo de Portugal na final do Euro 2016?",
+      "correct_answer": "Éder",
+      "incorrect_answers": ["Cristiano Ronaldo", "Nani", "Ricardo Quaresma"]
+    },
+    {
+      "id": 2203,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Que seleção venceu a Copa América Centenário de 2016?",
+      "correct_answer": "Chile",
+      "incorrect_answers": ["Argentina", "Brasil", "Colômbia"]
+    },
+    {
+      "id": 2204,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "De que ilha portuguesa é natural Cristiano Ronaldo?",
+      "correct_answer": "Madeira",
+      "incorrect_answers": ["Terceira", "Santa Maria", "Porto Santo"]
+    },
+    {
+      "id": 2205,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Qual destes clubes de futebol ingleses tem sede em Liverpool?",
+      "correct_answer": "Everton",
+      "incorrect_answers": ["West Ham United", "Crystal Palace", "Arsenal"]
+    },
+    {
+      "id": 2206,
+      "type": "boolean",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Em Wimbledon, os espectadores podem comprar as bolas de ténis usadas nos jogos.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 2207,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Que fabricante automóvel venceu as 24 Horas de Le Mans de 2016?",
+      "correct_answer": "Porsche",
+      "incorrect_answers": ["Toyota", "Audi", "Ferrari"]
+    },
+    {
+      "id": 2208,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Que seleção derrotou Portugal na final do Euro 2004?",
+      "correct_answer": "Grécia",
+      "incorrect_answers": ["Espanha", "França", "Países Baixos"]
+    },
+    {
+      "id": 2209,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Quem disputou mais torneios pela seleção alemã de futebol?",
+      "correct_answer": "Lothar Matthäus",
+      "incorrect_answers": ["Miroslav Klose", "Philipp Lahm", "Oliver Kahn"]
+    },
+    {
+      "id": 2210,
+      "type": "boolean",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Em 2008, Usain Bolt bateu o recorde mundial dos 100 metros com um atacador desapertado.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 2211,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Quantos torneios de Roland Garros venceu Björn Borg?",
+      "correct_answer": "6",
+      "incorrect_answers": ["4", "9", "2"]
+    },
+    {
+      "id": 2212,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Que treinador levou o FC Porto à vitória na Liga dos Campeões de 2004?",
+      "correct_answer": "José Mourinho",
+      "incorrect_answers": ["Jesualdo Ferreira", "André Villas-Boas", "Fernando Santos"]
+    },
+    {
+      "id": 2213,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Edson Arantes do Nascimento é o nome completo de que lendário futebolista?",
+      "correct_answer": "Pelé",
+      "incorrect_answers": ["Romário", "Zico", "Ronaldinho"]
+    },
+    {
+      "id": 2214,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Quem é considerado o melhor futebolista romeno de todos os tempos?",
+      "correct_answer": "Gheorghe Hagi",
+      "incorrect_answers": ["Cristian Chivu", "Nicolae Dobrin", "Gheorghe Popescu"]
+    },
+    {
+      "id": 2215,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Desporto",
+      "question": "Em que ano Carlos Lopes conquistou a medalha de ouro na maratona olímpica?",
+      "correct_answer": "1984",
+      "incorrect_answers": ["1980", "1988", "1976"]
+    }
+  ]
+}

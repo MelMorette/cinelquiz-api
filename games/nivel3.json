@@ -1,0 +1,140 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "id": 3301,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "Que patente militar tem o protagonista 'Nomad' em 'Crysis'?",
+      "correct_answer": "Primeiro-tenente",
+      "incorrect_answers": ["Capitão", "Primeiro-sargento", "Sargento-chefe"]
+    },
+    {
+      "id": 3302,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "Na série 'Ace Attorney', quem foi o verdadeiro responsável pela falsificação do relatório de autópsia do crucial incidente IS-7?",
+      "correct_answer": "Bansai Ichiyanagi",
+      "incorrect_answers": ["Manfred von Karma", "Gregory Edgeworth", "Tateyuki Shigaraki"]
+    },
+    {
+      "id": 3303,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "No Easter Egg 'Little Lost Girl' de 'Call of Duty: Black Ops II', qual é o último passo necessário para a conquista?",
+      "correct_answer": "Raise Hell",
+      "incorrect_answers": ["Freedom", "Skewer the Winged Beast", "Ascend from Darkness"]
+    },
+    {
+      "id": 3304,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "Durante o desenvolvimento de 'Super Mario World', a sela rígida do Yoshi era originalmente o quê?",
+      "correct_answer": "Uma carapaça",
+      "incorrect_answers": ["Uma fatia de gelatina", "Um poffin", "Um espigão"]
+    },
+    {
+      "id": 3305,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "Quando foi lançado o primeiro 'Call of Duty'?",
+      "correct_answer": "29 de outubro de 2003",
+      "incorrect_answers": ["1 de dezembro de 2003", "14 de novembro de 2002", "18 de julho de 2004"]
+    },
+    {
+      "id": 3306,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "Qual foi o primeiro jogo com classificação 'M' (Mature) desenvolvido pela Squaresoft/Square Enix?",
+      "correct_answer": "Parasite Eve",
+      "incorrect_answers": ["Final Fantasy VIII", "Front Mission", "Vagrant Story"]
+    },
+    {
+      "id": 3307,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "O Bracken, de 'Lethal Company', também é conhecido como:",
+      "correct_answer": "O Homem-Flor",
+      "incorrect_answers": ["O Fantasma", "O Demónio das Sombras", "Larry"]
+    },
+    {
+      "id": 3308,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "Que carro NÃO aparecia no jogo LEGO de 2002 'Drome Racers'?",
+      "correct_answer": "Wasp",
+      "incorrect_answers": ["Raptor", "Hornet", "Behemoth"]
+    },
+    {
+      "id": 3309,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "Como se chama o jacaré de 'Where's My Water?'?",
+      "correct_answer": "Swampy",
+      "incorrect_answers": ["Cranky", "Crocky", "Justice"]
+    },
+    {
+      "id": 3310,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "Em 'Magicka', que dois elementos se combinam para lançar o feitiço 'Nullify'?",
+      "correct_answer": "Arcano + Escudo",
+      "incorrect_answers": ["Relâmpago + Escudo", "Relâmpago + Vida", "Arcano + Vida"]
+    },
+    {
+      "id": 3311,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "No modo Zombies de 'Call of Duty: Black Ops', como se chama a versão 'Pack-a-Punch' da Galil?",
+      "correct_answer": "Lamentation",
+      "incorrect_answers": ["Galvanized Atomic Lead Insertion Liquidator", "Gabig", "Predictive Death Wish"]
+    },
+    {
+      "id": 3312,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "O meme 'All your base are belong to us' tem origem na má tradução para inglês de que videojogo?",
+      "correct_answer": "Zero Wing",
+      "incorrect_answers": ["F-Zero", "Wing Commander", "Star Wars: X-Wing"]
+    },
+    {
+      "id": 3313,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "Em 'Sonic the Hedgehog' (1991), quantas Chaos Emeralds era possível apanhar?",
+      "correct_answer": "6",
+      "incorrect_answers": ["8", "7", "9"]
+    },
+    {
+      "id": 3314,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "Qual é o nível máximo que se pode atingir em 'The Elder Scrolls IV: Oblivion', sem contar com os níveis de perícia, a classe e o signo?",
+      "correct_answer": "50",
+      "incorrect_answers": ["Sem limite", "80", "100"]
+    },
+    {
+      "id": 3315,
+      "type": "multiple",
+      "difficulty": "hard",
+      "category": "Videojogos",
+      "question": "Qual destes jogos retro foi lançado primeiro?",
+      "correct_answer": "Space Invaders",
+      "incorrect_answers": ["Galaga", "Pac-Man", "Asteroids"]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "id": 1101,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "O Brasil foi uma antiga colónia de que país?",
+      "correct_answer": "Portugal",
+      "incorrect_answers": ["Espanha", "Países Baixos", "França"]
+    },
+    {
+      "id": 1102,
+      "type": "boolean",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Kublai Khan era neto de Genghis Khan.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 1103,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Quem foi o primeiro presidente dos Estados Unidos?",
+      "correct_answer": "George Washington",
+      "incorrect_answers": ["James Madison", "Thomas Jefferson", "James K. Polk"]
+    },
+    {
+      "id": 1104,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Qual foi o primeiro desporto a ser praticado na Lua?",
+      "correct_answer": "Golfe",
+      "incorrect_answers": ["Futebol americano", "Ténis", "Futebol"]
+    },
+    {
+      "id": 1105,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Qual era a alcunha de Manfred von Richthofen?",
+      "correct_answer": "O Barão Vermelho",
+      "incorrect_answers": ["O Ás das Alturas", "A Serpente Azul", "O Atirador Alemão"]
+    },
+    {
+      "id": 1106,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Quem foi o primeiro governante do Haiti depois de o país conquistar a independência?",
+      "correct_answer": "Jean-Jacques Dessalines",
+      "incorrect_answers": ["Toussaint Louverture", "Henri Christophe", "Alexandre Pétion"]
+    },
+    {
+      "id": 1107,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Qual destes monumentos NÃO faz parte das 'Sete Maravilhas do Mundo Antigo' originais?",
+      "correct_answer": "Grande Muralha da China",
+      "incorrect_answers": ["Grande Pirâmide de Gizé", "Colosso de Rodes", "Jardins Suspensos da Babilónia"]
+    },
+    {
+      "id": 1108,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Em que país foi construída a Estátua da Liberdade, antes de ser enviada para os Estados Unidos?",
+      "correct_answer": "França",
+      "incorrect_answers": ["Alemanha", "Espanha", "Inglaterra"]
+    },
+    {
+      "id": 1109,
+      "type": "boolean",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Os Estados Unidos foram membros da Sociedade das Nações.",
+      "correct_answer": "Falso",
+      "incorrect_answers": ["Verdadeiro"]
+    },
+    {
+      "id": 1110,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Em que país nasceu Josef Estaline?",
+      "correct_answer": "Geórgia",
+      "incorrect_answers": ["Rússia", "Alemanha", "Polónia"]
+    },
+    {
+      "id": 1111,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Em que cidade nasceu a Daughters of Bilitis, a primeira organização conhecida de defesa dos direitos lésbicos nos Estados Unidos?",
+      "correct_answer": "São Francisco",
+      "incorrect_answers": ["Nova Iorque", "Chicago", "Los Angeles"]
+    },
+    {
+      "id": 1112,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "O alfabeto romano original não tinha as seguintes letras, EXCETO:",
+      "correct_answer": "X",
+      "incorrect_answers": ["W", "U", "J"]
+    },
+    {
+      "id": 1113,
+      "type": "boolean",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Os Estados Unidos foram o primeiro país a enviar um homem ao espaço.",
+      "correct_answer": "Falso",
+      "incorrect_answers": ["Verdadeiro"]
+    },
+    {
+      "id": 1114,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Em que ano afundou o Titanic?",
+      "correct_answer": "1912",
+      "incorrect_answers": ["1930", "1917", "1941"]
+    },
+    {
+      "id": 1115,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "História",
+      "question": "Como foi executado Sócrates?",
+      "correct_answer": "Envenenamento",
+      "incorrect_answers": ["Decapitação", "Fuzilamento", "Crucificação"]
+    }
+  ]
+}

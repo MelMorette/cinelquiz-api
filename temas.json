@@ -1,0 +1,19 @@
+{
+  "trivia_categories": [
+    {
+      "id": 15,
+      "name": "Videojogos",
+      "folder": "games"
+    },
+    {
+      "id": 21,
+      "name": "Desporto",
+      "folder":"desporto"
+    },
+    {
+      "id": 23,
+      "name": "História",
+      "folder":"historia"
+    }
+  ]
+}

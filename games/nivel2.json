@@ -1,0 +1,140 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "id": 3201,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Em que ano foi lançado 'Marvel vs. Capcom 2: New Age of Heroes'?",
+      "correct_answer": "2000",
+      "incorrect_answers": ["2001", "2003", "1998"]
+    },
+    {
+      "id": 3202,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Qual destes NÃO é o nome de um mapa jogável em 'PUBG: Battlegrounds'?",
+      "correct_answer": "Orinocco",
+      "incorrect_answers": ["Miramar", "Sanhok", "Vikendi"]
+    },
+    {
+      "id": 3203,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Em 'Night in the Woods', que instrumento tocava o Casey?",
+      "correct_answer": "Bateria",
+      "incorrect_answers": ["Baixo", "Piano", "Saxofone"]
+    },
+    {
+      "id": 3204,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Quantos finais normais tem o modo campanha de 'Cry of Fear'?",
+      "correct_answer": "4",
+      "incorrect_answers": ["5", "3", "6"]
+    },
+    {
+      "id": 3205,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "A quem é atribuída a criação do primeiro Easter Egg da história dos videojogos?",
+      "correct_answer": "Warren Robinett",
+      "incorrect_answers": ["Julius Smith", "Will Crowther", "Don Woods"]
+    },
+    {
+      "id": 3206,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Como se chama a máquina que falha e, na prática, condena a humanidade no início do primeiro 'Half-Life'?",
+      "correct_answer": "Espectrómetro antimassa",
+      "incorrect_answers": ["Gerador de oscilação", "Reator de fusão negra", "Ressonador de fusão negra"]
+    },
+    {
+      "id": 3207,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Na série 'Portal', com que nome foi fundada a Aperture Science no início dos anos 40?",
+      "correct_answer": "Aperture Fixtures",
+      "incorrect_answers": ["Aperture Lavatories", "Aperture Science Innovators", "Wheatley Laboratories"]
+    },
+    {
+      "id": 3208,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Qual destes jogos NÃO foi um título de lançamento da Nintendo Switch nos Estados Unidos?",
+      "correct_answer": "Voez",
+      "incorrect_answers": ["Just Dance 2017", "Snipperclips", "Fast RMX"]
+    },
+    {
+      "id": 3209,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Quem deu voz à personagem Joel em 'The Last of Us'?",
+      "correct_answer": "Troy Baker",
+      "incorrect_answers": ["Nolan North", "John DiMaggio", "Steve Blum"]
+    },
+    {
+      "id": 3210,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Qual é a famosa fala de Vaas em 'Far Cry 3'?",
+      "correct_answer": "Já te disse qual é a definição de insanidade?",
+      "incorrect_answers": ["Não te consegui entreter?", "Agora és meu, ouviste?!", "Talvez o melhor seja... andares com cuidado."]
+    },
+    {
+      "id": 3211,
+      "type": "boolean",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "David Baszucki foi cofundador da ROBLOX Corporation.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 3212,
+      "type": "boolean",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Em 'Portal', os Companion Cubes SÃO seres conscientes.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 3213,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Na série Pokémon, de que tipo é o Sudowoodo, o Pokémon Imitação?",
+      "correct_answer": "Pedra",
+      "incorrect_answers": ["Planta", "Inseto", "Terra"]
+    },
+    {
+      "id": 3214,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Qual foi o primeiro videojogo do género 'filme interativo'?",
+      "correct_answer": "Astron Belt",
+      "incorrect_answers": ["Dragon's Lair", "Cube Quest", "M.A.C.H. 3"]
+    },
+    {
+      "id": 3215,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "Videojogos",
+      "question": "Quem é o principal vilão da série 'Crash Bandicoot'?",
+      "correct_answer": "Dr. Neo Cortex",
+      "incorrect_answers": ["Dr. Evo-Cortex", "Dr. Cortox", "Sir Cartex"]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "id": 3101,
+      "type": "boolean",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "Em 'Super Mario Bros.', as nuvens e os arbustos usam o mesmo desenho, apenas com cores diferentes.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 3102,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "Em 'The Elder Scrolls IV: Oblivion', o cavalo Shadowmere é oferecido por que guilda?",
+      "correct_answer": "Dark Brotherhood",
+      "incorrect_answers": ["Thieves Guild", "Fighters Guild", "Mages Guild"]
+    },
+    {
+      "id": 3103,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "Em que ano foi lançado o jogo 'Dishonored'?",
+      "correct_answer": "2012",
+      "incorrect_answers": ["2011", "2008", "2013"]
+    },
+    {
+      "id": 3104,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "Em 'Danganronpa: Trigger Happy Havoc', como se chama o protagonista?",
+      "correct_answer": "Makoto Naegi",
+      "incorrect_answers": ["Hajime Hinata", "Nagito Komaeda", "Komaru Naegi"]
+    },
+    {
+      "id": 3105,
+      "type": "boolean",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "O estúdio independente Cing, criador de 'Hotel Dusk' e 'Last Window', abriu falência a 1 de março de 2010.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 3106,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "No jogo 'Dead Rising', qual é a profissão do protagonista Frank West?",
+      "correct_answer": "Fotojornalista",
+      "incorrect_answers": ["Duplo de motas", "Barman", "Mecânico"]
+    },
+    {
+      "id": 3107,
+      "type": "boolean",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "Em Pokémon, o Arbok evolui para Seviper.",
+      "correct_answer": "Falso",
+      "incorrect_answers": ["Verdadeiro"]
+    },
+    {
+      "id": 3108,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "Como se chama o mundo onde decorre o MMO 'RuneScape'?",
+      "correct_answer": "Gielinor",
+      "incorrect_answers": ["Glindor", "Azeroth", "Zaros"]
+    },
+    {
+      "id": 3109,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "Qual foi o primeiro jogo da série Batman 'Arkham'?",
+      "correct_answer": "Arkham Asylum",
+      "incorrect_answers": ["Arkham Knight", "Arkham City", "Arkham Origins"]
+    },
+    {
+      "id": 3110,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "Em que ano foi lançado 'Metal Gear Solid' na América do Norte?",
+      "correct_answer": "1998",
+      "incorrect_answers": ["1987", "2001", "2004"]
+    },
+    {
+      "id": 3111,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "Em 'Grand Theft Auto V', qual era o antigo apelido de Michael De Santa?",
+      "correct_answer": "Townley",
+      "incorrect_answers": ["De Santos", "Watson", "Simpson"]
+    },
+    {
+      "id": 3112,
+      "type": "boolean",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "Em 'Tony Hawk's Underground', o amigo do protagonista que se torna seu rival chama-se 'Jeff Sampson'.",
+      "correct_answer": "Falso",
+      "incorrect_answers": ["Verdadeiro"]
+    },
+    {
+      "id": 3113,
+      "type": "boolean",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "Na história da série 'Metal Gear Solid', Solid Snake é um clone criado a partir do ADN de Big Boss.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 3114,
+      "type": "boolean",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "O Luigi é mais alto do que o Mario.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 3115,
+      "type": "multiple",
+      "difficulty": "easy",
+      "category": "Videojogos",
+      "question": "Qual destas NÃO é uma 'Origin' de 'Dragon Age: Origins'?",
+      "correct_answer": "Humano Plebeu",
+      "incorrect_answers": ["Anão Plebeu", "Anão Nobre", "Humano Nobre"]
+    }
+  ]
+}

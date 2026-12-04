@@ -1,0 +1,140 @@
+{
+  "response_code": 0,
+  "results": [
+    {
+      "id": 1201,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "Em que ano ocorreram o sismo e o tsunami do Oceano Índico de 26 de dezembro?",
+      "correct_answer": "2004",
+      "incorrect_answers": ["2006", "2008", "2002"]
+    },
+    {
+      "id": 1202,
+      "type": "boolean",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "O Brasil já foi um império.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 1203,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "Qual destas instalações NÃO existia no Titanic?",
+      "correct_answer": "Sala de desmaios",
+      "incorrect_answers": ["Banho turco", "Canil", "Campo de squash"]
+    },
+    {
+      "id": 1204,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "Que imperador romano levou o Império Romano à sua máxima extensão territorial?",
+      "correct_answer": "Trajano",
+      "incorrect_answers": ["Júlio César", "Cláudio", "Constantino, o Grande"]
+    },
+    {
+      "id": 1205,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "O genocídio dos Herero, em África, foi cometido por qual destas potências coloniais?",
+      "correct_answer": "Alemanha",
+      "incorrect_answers": ["Grã-Bretanha", "Bélgica", "França"]
+    },
+    {
+      "id": 1206,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "Quem foi um estratega militar do período Zhou Oriental?",
+      "correct_answer": "Sun Tzu",
+      "incorrect_answers": ["Lu Bu", "Genghis Khan", "Vlad, o Empalador"]
+    },
+    {
+      "id": 1207,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "A Pequena Entente foi uma aliança formada contra que país?",
+      "correct_answer": "Hungria",
+      "incorrect_answers": ["Alemanha", "França", "Prússia"]
+    },
+    {
+      "id": 1208,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "Em que ano a Austrália se tornou uma federação?",
+      "correct_answer": "1901",
+      "incorrect_answers": ["1910", "1899", "1911"]
+    },
+    {
+      "id": 1209,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "Em que ano decorreu a Batalha de Azincourt?",
+      "correct_answer": "1415",
+      "incorrect_answers": ["1463", "1401", "1422"]
+    },
+    {
+      "id": 1210,
+      "type": "boolean",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "A Guerra dos Cem Anos durou mais de cem anos.",
+      "correct_answer": "Verdadeiro",
+      "incorrect_answers": ["Falso"]
+    },
+    {
+      "id": 1211,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "Que edifício foi incendiado a 24 de agosto de 1814?",
+      "correct_answer": "A Casa Branca",
+      "incorrect_answers": ["O Edifício do Parlamento", "O Edifício da Grande Assembleia Nacional", "O Palácio da Nação"]
+    },
+    {
+      "id": 1212,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "Como se chamou o movimento cultural afro-americano centrado no norte de Manhattan nas décadas de 1920 e 1930?",
+      "correct_answer": "Renascimento do Harlem",
+      "incorrect_answers": ["Renascimento de Inwood", "Renascimento de Bed-Stuy", "Renascimento do Upper East"]
+    },
+    {
+      "id": 1213,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "Quem foi o principal responsável pela construção do Canal do Suez?",
+      "correct_answer": "Ferdinand de Lesseps",
+      "incorrect_answers": ["Louis-Eugène Cavaignac", "John Milton", "Johann Lukas von Hildebrandt"]
+    },
+    {
+      "id": 1214,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "Qual era o deus grego do Sol?",
+      "correct_answer": "Hélios",
+      "incorrect_answers": ["Zeus", "Hades", "Poseidon"]
+    },
+    {
+      "id": 1215,
+      "type": "multiple",
+      "difficulty": "medium",
+      "category": "História",
+      "question": "Em que ano foi registado o último caso natural de varíola?",
+      "correct_answer": "1977",
+      "incorrect_answers": ["1982", "1980", "1990"]
+    }
+  ]
+}
